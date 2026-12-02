@@ -23,7 +23,7 @@ public class FireEnemyAI : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        
+        if (!agent.enabled) return;
     }
 
     private IEnumerator Attack()

@@ -68,10 +68,10 @@ public static List<LoadoutDeck> Starting_Decks = new List<LoadoutDeck>()
 #region Drops
 public static Dictionary<ElementType, List<string>> DropPools = new Dictionary<ElementType, List<string>>()
 {
-    { ElementType.Lightning, new List<string>() { "charge", "lightningshot", "chainlightning", "lightningbolt" } },
+    { ElementType.Lightning, new List<string>() { "charge", "lightningshot", "chainlightning", "lightningbolt", "lightningrush" } },
     { ElementType.Ice, new List<string>() { "freeze", "icebolt" } },
     { ElementType.Fire, new List<string>() { "burn", "firebolt" } },
-    {ElementType.None, new List<string>() { "shield" } },
+    {ElementType.None, new List<string>() { "shield",  } },
 };
 #endregion
 }

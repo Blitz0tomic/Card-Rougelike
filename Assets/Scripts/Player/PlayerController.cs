@@ -228,7 +228,7 @@ public class PlayerController : MonoBehaviour
             rb.MoveRotation(rb.rotation * deltaRotation);
         
     }
-    #region jump
+    
     private void Jump() 
     {
         if (IsGrounded())
@@ -240,9 +240,7 @@ public class PlayerController : MonoBehaviour
     {
         return Physics.CheckSphere(new Vector3(transform.position.x, transform.position.y - 1, transform.position.z), .2f, ground);
     }
-    #endregion
-
-    
+       
     
     private void Die()
     {

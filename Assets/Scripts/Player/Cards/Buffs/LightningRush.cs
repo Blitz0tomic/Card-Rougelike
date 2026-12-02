@@ -17,6 +17,7 @@ public class LightningRush : Card
     public override void Crystalize()
     {
         //permanantly increase move speed
+        base.Crystalize();
     }
 
    

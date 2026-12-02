@@ -63,19 +63,23 @@ public class EnemyHealth : MonoBehaviour
                 TakeDamage(damagePerTick, ElementType.Fire);
                 elapsed += tickInterval;
             }
+            burning = false;
         }
     }
 
     private void Die()
     {
-        if (dead){return;}
+        if (dead)
+        {
+            return;
+        }
+        dead = true;
         Destroy(gameObject);
         DropCards();
     }
 
     private void DropCards()
     {
-        if (element == ElementType.None){return;}
         List<string> pool = CardLibrary.DropPools[element];
         string id = pool[Random.Range(0, pool.Count)];
         Debug.Log("dropped " + id);

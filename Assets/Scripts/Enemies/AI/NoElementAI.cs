@@ -21,7 +21,9 @@ public class NoElementAI : MonoBehaviour
     }
     // Update is called once per frame
     void Update()
-    {       //track distance to player and chase them   
+    {   
+            if (!agent.enabled) return;   
+            //track distance to player and chase them   
             DistanceToPlayer = Vector3.Distance(agent.gameObject.transform.position, player.transform.position);
             agent.destination = player.transform.position;
 
