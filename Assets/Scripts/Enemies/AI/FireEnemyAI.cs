@@ -32,7 +32,6 @@ public class FireEnemyAI : MonoBehaviour
 
 
         StartCoroutine(AttackDelay());
-        return null;
     }
     private IEnumerator AttackDelay()
     {

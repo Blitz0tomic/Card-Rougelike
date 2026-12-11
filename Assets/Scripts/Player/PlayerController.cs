@@ -42,7 +42,7 @@ public class PlayerController : MonoBehaviour
     public float rotateSpeed = 100;
 
     public float Maxspeed = 50f;
-    public Vector3 maxSpeed;
+    public Vector3 MaxSpeed;
     public GameObject attackBox;
 
     public int SelectedCard = 0;
@@ -246,5 +246,6 @@ public class PlayerController : MonoBehaviour
     {
         Debug.Log("Player died");
         Destroy(gameObject);
+        SceneManager.LoadScene("DeathScreen");
     }
 }

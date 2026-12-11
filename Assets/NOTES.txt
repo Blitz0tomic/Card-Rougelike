@@ -8,8 +8,6 @@ Game notes
 			other cards 
 		farther out
 			
-			models for the player, chests, and Enemies
-
 		Farthest out
 			
 	Windows Computer
@@ -21,14 +19,15 @@ Game notes
 					[ ] Ice
 					[X] Lightning
 		Farther out
-
+			models for the player, chests, and Enemies
+			
 		Farthest out
 			Design actual levels
+
 	Either one
 		make Autoplay timers longer to encourage manual play
 
 
 Extra notes
-
 			The player character should be a vaguely Raccoon Humanoid with a big crossbody messenger/style bag and small containers on a Bandoleer/Slugterra Chest strap thing, and wearing a cloak/cape that changes color based on the Chosen element at the beginning
 			the Enemies are elemental spirits that are loose and running around 

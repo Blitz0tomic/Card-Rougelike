@@ -32,7 +32,6 @@ public class IceEnemyAI : MonoBehaviour
 
 
         StartCoroutine(AttackDelay());
-        return null;
     }
     private IEnumerator AttackDelay()
     {

@@ -6,7 +6,7 @@ using static CardLibrary;
 public static class CardFactory
 {
     private static Dictionary<string, Func<Card>> cards =
-        new Dictionary<string, Func<Card>>()
+        new Dictionary<string, Func<Card>>(StringComparer.OrdinalIgnoreCase)
         {
             
         #region colorless
